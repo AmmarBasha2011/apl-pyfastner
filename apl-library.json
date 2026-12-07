@@ -2,7 +2,7 @@
   "name": "pyfastner",
   "package": "PyFastNER",
   "version": "1.0.0",
-  "title": "مكتبة pyfastner — مكتبة PyFastNER للغة APL للغة APL",
+  "title": "مكتبة pyfastner للغة APL",
   "description": "مكتبة PyFastNER للغة APL. كلمات عربية للغة APL تلف حزمة PyFastNER.",
   "entry": "pyfastner_funcs.py",
   "license": "PSF-2.0",
