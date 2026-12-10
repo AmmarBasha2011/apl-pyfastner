@@ -1,20 +1,20 @@
 {
-  "name": "pyfastner",
-  "package": "PyFastNER",
-  "version": "1.0.0",
-  "title": "مكتبة pyfastner للغة APL",
-  "description": "مكتبة PyFastNER للغة APL. كلمات عربية للغة APL تلف حزمة PyFastNER.",
-  "entry": "pyfastner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyFastNER"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyfastner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyfastner"
+ "name": "pyfastner",
+ "package": "PyFastNER",
+ "version": "1.0.0",
+ "title": "مكتبة pyfastner للغة APL",
+ "description": "استخراج الكيانات المسمّاة بسرعة بأسماء عربية: القواميس والتكرار.",
+ "entry": "pyfastner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyFastNER"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyfastner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyfastner"
 }
